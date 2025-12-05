@@ -1,0 +1,29 @@
+[
+  {
+    "_id": "62cb0dfb5364391544056276",
+    "reviewMessage": "Kindly leave us a review on Google and follow us on\nInstagram: Link\nGoogle: Link\nInstagram: Link",
+    "jobInvoiceNote": "Thank you for choosing Us. \n\nWe appreciate your business and look forward to working with you again in the future.",
+    "feedbackMessage": "To help us improve our service, I’d be grateful if you could complete our survey below. It should only take a few minutes.\nLink\nSix Wraps Studio",
+    "promotionalMessage": "Dear Customer, \nThank you for choosing SixWraps Studio. \nStatus Update: Your vehicle has been checked In - Our Specialist are working on your vehicle. \nCheers! ",
+    "organizationId": "62cb38c3545e2c21105f227d",
+    "franchiseId": "6533a1f19bab273e3c1e9a7f",
+    "statusTexts": [
+      {
+        "status": "checked_in",
+        "text": "Dear Customer, \nThank you for choosing SixWraps Studio. \nStatus Update: Your vehicle has been checked In - Our Specialist are working on your vehicle. \nCheers! "
+      },
+      {
+        "status": "in_progress",
+        "text": "job is in progress\n\nWork has started on your vehicle. We will keep you posted on the status.\nThank you for choosing Six Wraps Studio."
+      },
+      {
+        "status": "delivered",
+        "text": "job is completed and delivered but pending payment\n\nYou Vehicle has been delivered. Thank you for choosing Six Wraps Studio. "
+      },
+      {
+        "status": "completed",
+        "text": "job is completed and payment is received and the job is delivered (send feedback message)\n\nTo help us improve our service, I’d be grateful if you could complete our survey below. It should only take a few minutes.\nLink\nSix Wraps Studio"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+const router = require("express").Router()
+
+const auth = require("./auth")
+const jobs = require("./jobs")
+const users = require("./users")
+const upload = require("./upload")
+const profile = require("./profile")
+const invites = require("./invites")
+const services = require("./services")
+const vehicles = require("./vehicles")
+const analytics = require("./analytics")
+const customers = require("./customers")
+const organizations = require("./organizations")
+
+router.use("/auth", auth)
+router.use("/jobs", jobs)
+router.use("/users", users)
+router.use("/upload", upload)
+router.use("/profile", profile)
+router.use("/invites", invites)
+router.use("/services", services)
+router.use("/vehicles", vehicles)
+router.use("/customers", customers)
+router.use("/analytics", analytics)
+router.use("/organizations", organizations)
+
+module.exports = router

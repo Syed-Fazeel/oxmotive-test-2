@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "62c99d71a760da571cdddb0a",
+    "role": "user",
+    "status": "active",
+    "firstName": "Talha",
+    "lastName": "Ahmad",
+    "email": "talha@gmail.com",
+    "password": "$2a$10$R/Dh53NpNAKYZ0Wb8LdYbernBaGBOT9GZgj4.k4MBj8ROYgDsyPp.",
+    "dateOfBirth": "1998-08-28T12:15:04Z",
+    "gender": "male",
+    "phone": "07946424692"
+  }
+]

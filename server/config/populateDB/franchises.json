@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "6533a1f19bab273e3c1e9a7f",
+    "status": "active",
+    "email": "talha@gmail.com",
+    "name": "Default",
+    "users": [
+      {
+        "role": "admin",
+        "isOwner": true,
+        "userId": "62c99d71a760da571cdddb0a"
+      }
+    ],
+    "organizationId": "62cb38c3545e2c21105f227d",
+    "createdAt": "2023-10-21T10:03:29.220Z",
+    "updatedAt": "2023-10-21T10:03:29.220Z"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "_id": "62cb38c3545e2c21105f227d",
+    "status": "active",
+    "name": "Talha",
+    "email": "talha@gmail.com",
+    "users": [{ "role": "admin", "userId": "62c99d71a760da571cdddb0a" }]
+  }
+]
